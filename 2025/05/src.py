@@ -1,4 +1,4 @@
-from helpers2025 import get_all_integers_from_string
+from helpers import get_all_integers_from_string
 from utils import aoc_part
 
 
